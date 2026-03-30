@@ -1,0 +1,29 @@
+# Binaries
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Build artifacts
+*.out
+
+# Go workspace / coverage
+coverage.out
+*.coverprofile
+
+# Dependency/vendor
+vendor/
+
+# Environment files
+.env
+.env.*
+
+# IDE/editor
+.idea/
+.vscode/
+*.swp
+.DS_Store

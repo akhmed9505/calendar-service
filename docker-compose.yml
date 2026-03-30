@@ -1,0 +1,9 @@
+services:
+  calendar-app:
+    build: .
+    container_name: calendar_server
+    ports:
+      - "8080:8080"
+    restart: always
+    volumes:
+      - ./config:/app/config
